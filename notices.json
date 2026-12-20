@@ -1,0 +1,40 @@
+{
+  "included": {
+    "mora": {
+      "source": "https://www.nps.gov/mora/learn/news/public-lands-day-2019.htm",
+      "published": "September 23, 2019",
+      "first": 36,
+      "last": 47,
+      "words": 457
+    },
+    "fova": {
+      "source": "https://www.nps.gov/fova/learn/news/goday2019.htm",
+      "published": "May 28, 2019",
+      "first": 40,
+      "last": 48,
+      "words": 410
+    },
+    "wrbr": {
+      "source": "https://www.nps.gov/wrbr/learn/news/18_046.htm",
+      "published": "October 4, 2018",
+      "first": 37,
+      "last": 48,
+      "words": 345
+    },
+    "carl": {
+      "source": "https://www.nps.gov/carl/learn/news/50th-news.htm",
+      "published": "September 25, 2018",
+      "first": 38,
+      "last": 47,
+      "words": 361
+    },
+    "neri": {
+      "source": "https://www.nps.gov/neri/learn/news/nps-hosts-open-house-to-express-appreciation-for-community-support-during-partial-government-shutdown.htm",
+      "published": "January 31, 2019",
+      "first": 38,
+      "last": 43,
+      "words": 310
+    }
+  },
+  "method": "Exploratory excerpts from National Park Service announcements selected after observing the AI notice results. Lines refer to extracted page views. Retained visible text, removed link and bullet markup, rendered superscript text inline, normalized whitespace. Contact blocks excluded."
+}

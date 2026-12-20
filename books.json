@@ -1,0 +1,104 @@
+{
+  "included": {
+    "79985": {
+      "title": "With the Russians in Manchuria",
+      "author": "Maurice Baring",
+      "printed": "London: Methuen, 1906",
+      "release": "November 12, 2026",
+      "first": 109,
+      "last": 116,
+      "words": 875,
+      "link": "https://www.gutenberg.org/ebooks/79985",
+      "archive": "https://gutenberg.pglaf.org/cache/epub/79985/pg79985.txt",
+      "hash": "9d530d5fd233d177519582f8e2160c132cd00c67d67b920a8301d1da4b5a15e1"
+    },
+    "79989": {
+      "title": "Usury",
+      "author": "Helen R. Hull",
+      "printed": "New York: The Masses Publishing Co., 1916",
+      "release": "November 13, 2026",
+      "first": 4,
+      "last": 24,
+      "words": 795,
+      "link": "https://www.gutenberg.org/ebooks/79989",
+      "archive": "https://gutenberg.pglaf.org/cache/epub/79989/pg79989.txt",
+      "hash": "55353015fbc156ffab7e31a30b3b481cdc827bf2c08309ce15831b3de234de43"
+    },
+    "79991": {
+      "title": "Hot countries",
+      "author": "Alec Waugh",
+      "printed": "New York: The Literary Guild, 1930",
+      "release": "November 13, 2026",
+      "first": 59,
+      "last": 64,
+      "words": 880,
+      "link": "https://www.gutenberg.org/ebooks/79991",
+      "archive": "https://gutenberg.pglaf.org/cache/epub/79991/pg79991.txt",
+      "hash": "b97140a52317bab184c362a62e9da59fc4f1ce5bec17d753b67088aac5ceaa56"
+    },
+    "79993": {
+      "title": "Mrs. Fitzherbert and George IV; vol. 1 of 2",
+      "author": "W. H. Wilkins",
+      "printed": "London: Longmans, Green, and Co., 1905",
+      "release": "November 13, 2026",
+      "first": 35,
+      "last": 38,
+      "words": 773,
+      "link": "https://www.gutenberg.org/ebooks/79993",
+      "archive": "https://gutenberg.pglaf.org/cache/epub/79993/pg79993.txt",
+      "hash": "e3f50c5092f68dc51cc4052fbc0c6cc439fb856d9fbe807b20810a70d90701a9"
+    },
+    "79994": {
+      "title": "Mrs. Fitzherbert and George IV; vol. 2 of 2",
+      "author": "W. H. Wilkins",
+      "printed": "London: Longmans, Green, and Co., 1905",
+      "release": "November 13, 2026",
+      "first": 405,
+      "last": 407,
+      "words": 950,
+      "link": "https://www.gutenberg.org/ebooks/79994",
+      "archive": "https://gutenberg.pglaf.org/cache/epub/79994/pg79994.txt",
+      "hash": "7cdf58482de64369014a889f7541c68527660f5ba8ce3319ada588239d60478e"
+    },
+    "79995": {
+      "title": "Essentials of happiness",
+      "author": "Dr. F. F. Tanaka",
+      "printed": "Los Angeles: J. F. Rowney Press, 1922",
+      "release": "November 14, 2026",
+      "first": 169,
+      "last": 176,
+      "words": 811,
+      "link": "https://www.gutenberg.org/ebooks/79995",
+      "archive": "https://gutenberg.pglaf.org/cache/epub/79995/pg79995.txt",
+      "hash": "271422ca914f8ff90945fd2fcf0ad9c4eff7cb4f02395d5f40bfeb120c2ddd7e"
+    },
+    "80000": {
+      "title": "The birds of America, from drawings made in the United States and their territories",
+      "author": "John James Audubon",
+      "printed": "New York: J. J. Audubon, 1839",
+      "release": "November 14, 2026",
+      "first": 213,
+      "last": 215,
+      "words": 974,
+      "link": "https://www.gutenberg.org/ebooks/80000",
+      "archive": "https://gutenberg.pglaf.org/cache/epub/80000/pg80000.txt",
+      "hash": "be8e522f61a20184656aaa5da9e04db191d22ade9422078cf44d93bb2af92686"
+    }
+  },
+  "excluded": {
+    "79986": "No English file in the catalog slice downloaded",
+    "79987": "No English file in the catalog slice downloaded",
+    "79988": "No English file in the catalog slice downloaded",
+    "79992": "No English file in the catalog slice downloaded",
+    "79997": "No English file in the catalog slice downloaded",
+    "79998": "No English file in the catalog slice downloaded",
+    "79999": "No English file in the catalog slice downloaded",
+    "79980": "Outside conservative through-1930 print cutoff or unclear date",
+    "79982": "Outside conservative through-1930 print cutoff or unclear date",
+    "79983": "Outside conservative through-1930 print cutoff or unclear date",
+    "79981": "Body under 750 words",
+    "79984": "Body under 750 words",
+    "79990": "Translated edition",
+    "79996": "Translated edition"
+  }
+}

@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="796" viewBox="0 0 780 796" role="img" aria-labelledby="title desc">
+<title id="title">GPTZero labels by event and assignment</title>
+<desc id="desc">The bars show AI, mixed and human scores, in that order. Each row gives both returned labels.</desc>
+<rect width="780" height="796" rx="14" fill="#faf7f0"/>
+<g font-family="Arial, sans-serif" fill="#26211e">
+<text x="25" y="42" text-anchor="start" font-size="30" font-weight="700" fill="#26211e">How GPTZero read each pair</text>
+<text x="25" y="77" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Class scores</text>
+<rect x="171" y="63" width="17" height="14" fill="#125758"/>
+<text x="195" y="77" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">AI</text>
+<rect x="248" y="63" width="17" height="14" fill="#bb8415"/>
+<text x="272" y="77" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Mixed</text>
+<rect x="363" y="63" width="17" height="14" fill="#942847"/>
+<text x="387" y="77" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Human</text>
+<text x="508" y="77" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Each bar totals 100%.</text>
+<text x="25" y="124" text-anchor="start" font-size="19" font-weight="700" fill="#26211e">Event</text>
+<text x="184" y="124" text-anchor="start" font-size="19" font-weight="700" fill="#26211e">Local report</text>
+<text x="486" y="124" text-anchor="start" font-size="19" font-weight="700" fill="#26211e">Short story</text>
+<path d="M25 135H755" stroke="#ded8cd"/>
+<text x="25" y="160" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Bell</text>
+<text x="184" y="160" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="146" width="186.1658" height="15" fill="#125758"/>
+<rect x="438.1658" y="146" width="11.8342" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="146" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="160" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="554.0000" y="146" width="165.3668" height="15" fill="#125758"/>
+<rect x="719.3668" y="146" width="32.6332" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="146" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 173H755" stroke="#ded8cd"/>
+<text x="25" y="198" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Ferry</text>
+<text x="184" y="198" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="184" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="184" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="184" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="198" text-anchor="start" font-size="17" font-weight="700" fill="#765407">Mixed</text>
+<rect x="554.0000" y="184" width="51.0664" height="15" fill="#125758"/>
+<rect x="605.0664" y="184" width="146.9336" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="184" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 211H755" stroke="#ded8cd"/>
+<text x="25" y="236" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Cinema</text>
+<text x="184" y="236" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="222" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="222" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="222" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="236" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="554.0000" y="222" width="168.6325" height="15" fill="#125758"/>
+<rect x="722.6325" y="222" width="29.3675" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="222" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 249H755" stroke="#ded8cd"/>
+<text x="25" y="274" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Canoe</text>
+<text x="184" y="274" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="260" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="260" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="260" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="274" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="554.0000" y="260" width="198.0000" height="15" fill="#125758"/>
+<rect x="752.0000" y="260" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="260" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 287H755" stroke="#ded8cd"/>
+<text x="25" y="312" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Lemons</text>
+<text x="184" y="312" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="298" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="298" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="298" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="312" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="554.0000" y="298" width="198.0000" height="15" fill="#125758"/>
+<rect x="752.0000" y="298" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="298" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 325H755" stroke="#ded8cd"/>
+<text x="25" y="350" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Map</text>
+<text x="184" y="350" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="336" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="336" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="336" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="350" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="554.0000" y="336" width="198.0000" height="15" fill="#125758"/>
+<rect x="752.0000" y="336" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="336" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 363H755" stroke="#ded8cd"/>
+<text x="25" y="388" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Pottery</text>
+<text x="184" y="388" text-anchor="start" font-size="17" font-weight="700" fill="#765407">Mixed</text>
+<rect x="252.0000" y="374" width="17.6771" height="15" fill="#125758"/>
+<rect x="269.6771" y="374" width="180.3229" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="374" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="388" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="554.0000" y="374" width="198.0000" height="15" fill="#125758"/>
+<rect x="752.0000" y="374" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="374" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 401H755" stroke="#ded8cd"/>
+<text x="25" y="426" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Suitcase</text>
+<text x="184" y="426" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="412" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="412" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="412" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="426" text-anchor="start" font-size="17" font-weight="700" fill="#765407">Mixed</text>
+<rect x="554.0000" y="412" width="89.0650" height="15" fill="#125758"/>
+<rect x="643.0650" y="412" width="108.9350" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="412" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 439H755" stroke="#ded8cd"/>
+<text x="25" y="464" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Accordion</text>
+<text x="184" y="464" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="450" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="450" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="450" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="464" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="554.0000" y="450" width="198.0000" height="15" fill="#125758"/>
+<rect x="752.0000" y="450" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="450" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 477H755" stroke="#ded8cd"/>
+<text x="25" y="502" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Mosaic</text>
+<text x="184" y="502" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="488" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="488" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="488" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="502" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="554.0000" y="488" width="198.0000" height="15" fill="#125758"/>
+<rect x="752.0000" y="488" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="488" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 515H755" stroke="#ded8cd"/>
+<text x="25" y="540" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Rowing</text>
+<text x="184" y="540" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="526" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="526" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="526" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="540" text-anchor="start" font-size="17" font-weight="700" fill="#942847">Human</text>
+<rect x="554.0000" y="526" width="20.6378" height="15" fill="#125758"/>
+<rect x="574.6378" y="526" width="17.6390" height="15" fill="#bb8415"/>
+<rect x="592.2768" y="526" width="159.7232" height="15" fill="#942847"/>
+<path d="M25 553H755" stroke="#ded8cd"/>
+<text x="25" y="578" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Photograph</text>
+<text x="184" y="578" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="564" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="564" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="564" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="578" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="554.0000" y="564" width="198.0000" height="15" fill="#125758"/>
+<rect x="752.0000" y="564" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="564" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 591H755" stroke="#ded8cd"/>
+<text x="25" y="616" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Choir</text>
+<text x="184" y="616" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="602" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="602" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="602" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="616" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="554.0000" y="602" width="187.2305" height="15" fill="#125758"/>
+<rect x="741.2305" y="602" width="10.7695" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="602" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 629H755" stroke="#ded8cd"/>
+<text x="25" y="654" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Kite</text>
+<text x="184" y="654" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="640" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="640" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="640" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="654" text-anchor="start" font-size="17" font-weight="700" fill="#765407">Mixed</text>
+<rect x="554.0000" y="640" width="70.3895" height="15" fill="#125758"/>
+<rect x="624.3895" y="640" width="127.6105" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="640" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 667H755" stroke="#ded8cd"/>
+<text x="25" y="692" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Curtain</text>
+<text x="184" y="692" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="678" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="678" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="678" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="692" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="554.0000" y="678" width="146.7693" height="15" fill="#125758"/>
+<rect x="700.7693" y="678" width="51.2307" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="678" width="0.0000" height="15" fill="#942847"/>
+<path d="M25 705H755" stroke="#ded8cd"/>
+<text x="25" y="730" text-anchor="start" font-size="18" font-weight="400" fill="#26211e">Ducks</text>
+<text x="184" y="730" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="252.0000" y="716" width="198.0000" height="15" fill="#125758"/>
+<rect x="450.0000" y="716" width="0.0000" height="15" fill="#bb8415"/>
+<rect x="450.0000" y="716" width="0.0000" height="15" fill="#942847"/>
+<text x="486" y="730" text-anchor="start" font-size="17" font-weight="700" fill="#125758">AI</text>
+<rect x="554.0000" y="716" width="118.9200" height="15" fill="#125758"/>
+<rect x="672.9200" y="716" width="79.0800" height="15" fill="#bb8415"/>
+<rect x="752.0000" y="716" width="0.0000" height="15" fill="#942847"/>
+<text x="25" y="776" text-anchor="start" font-size="17" font-weight="400" fill="#544b44">mrbuho-O   /   GPTZero 5.0b   /   16 invented events, 32 AI drafts</text>
+</g></svg>
